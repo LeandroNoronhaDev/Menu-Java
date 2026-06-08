@@ -3,6 +3,8 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        String nome = "";
+        int idade = 0;
         int opc;
 
         do {
@@ -22,16 +24,18 @@ public class Main {
                     System.out.println("====CADASTRO====");
 
                     System.out.println("DIGITE SEU NOME: ");
-                    String nome = scanner.nextLine();
+                    nome = scanner.nextLine();
 
                     System.out.println("DIGITE SUA IDADE: ");
-                    int idade = scanner.nextInt();
+                    idade = scanner.nextInt();
                     scanner.nextLine();
 
                     System.out.println("Cadastrado com sucesso: " + nome + " (" + idade + " anos).");
                     break;
                 case 2:
                     System.out.println("====CONSULTA====");
+                    System.out.println("Nome: " + nome);
+                    System.out.println("Idade: " + idade);
                     break;
                 case 3:
                     System.out.println("SAINDO DO SISTEMA...");
